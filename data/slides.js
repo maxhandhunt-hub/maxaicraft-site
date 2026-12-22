@@ -1,122 +1,122 @@
 window.slidesData = [
   {
     "id": 0,
-    "file": "assets/slides/01_prompt_engineering.png",
+    "file": "assets/v52/skill-01.webp",
     "title": "Prompt Engineering",
     "subtitle": "Промпт-инжиниринг",
     "number": "01",
-    "thumb": "assets/slides/thumbs/01_prompt_engineering.webp"
+    "thumb": "assets/v52/thumb-01.webp"
   },
   {
     "id": 1,
-    "file": "assets/slides/02_ai_automation.png",
+    "file": "assets/v52/skill-02.webp",
     "title": "AI Automation",
     "subtitle": "AI-автоматизация",
     "number": "02",
-    "thumb": "assets/slides/thumbs/02_ai_automation.webp"
+    "thumb": "assets/v52/thumb-02.webp"
   },
   {
     "id": 2,
-    "file": "assets/slides/03_ai_agents.png",
+    "file": "assets/v52/skill-03.webp",
     "title": "AI Agents",
     "subtitle": "Агентные workflow",
     "number": "03",
-    "thumb": "assets/slides/thumbs/03_ai_agents.webp"
+    "thumb": "assets/v52/thumb-03.webp"
   },
   {
     "id": 3,
-    "file": "assets/slides/04_llm_gpt.png",
+    "file": "assets/v52/skill-04.webp",
     "title": "LLM / GPT",
     "subtitle": "Большие языковые модели",
     "number": "04",
-    "thumb": "assets/slides/thumbs/04_llm_gpt.webp"
+    "thumb": "assets/v52/thumb-04.webp"
   },
   {
     "id": 4,
-    "file": "assets/slides/05_code_generation.png",
+    "file": "assets/v52/skill-05.webp",
     "title": "Code Generation",
     "subtitle": "Генерация кода",
     "number": "05",
-    "thumb": "assets/slides/thumbs/05_code_generation.webp"
+    "thumb": "assets/v52/thumb-05.webp"
   },
   {
     "id": 5,
-    "file": "assets/slides/06_ai_product_management.png",
+    "file": "assets/v52/skill-06.webp",
     "title": "AI Product Management",
     "subtitle": "AI-продуктовое управление",
     "number": "06",
-    "thumb": "assets/slides/thumbs/06_ai_product_management.webp"
+    "thumb": "assets/v52/thumb-06.webp"
   },
   {
     "id": 6,
-    "file": "assets/slides/07_ai_research.png",
+    "file": "assets/v52/skill-07.webp",
     "title": "AI Research",
     "subtitle": "Исследования с проверяемостью",
     "number": "07",
-    "thumb": "assets/slides/thumbs/07_ai_research.webp"
+    "thumb": "assets/v52/thumb-07.webp"
   },
   {
     "id": 7,
-    "file": "assets/slides/08_data_analysis.png",
+    "file": "assets/v52/skill-08.webp",
     "title": "Data Analysis",
     "subtitle": "Данные и валидация",
     "number": "08",
-    "thumb": "assets/slides/thumbs/08_data_analysis.webp"
+    "thumb": "assets/v52/thumb-08.webp"
   },
   {
     "id": 8,
-    "file": "assets/slides/09_ai_design_ux.png",
+    "file": "assets/v52/skill-09.webp",
     "title": "AI Design / UX",
     "subtitle": "AI-дизайн и UX",
     "number": "09",
-    "thumb": "assets/slides/thumbs/09_ai_design_ux.webp"
+    "thumb": "assets/v52/thumb-09.webp"
   },
   {
     "id": 9,
-    "file": "assets/slides/10_ai_marketing.png",
+    "file": "assets/v52/skill-10.webp",
     "title": "AI Marketing",
     "subtitle": "AI-маркетинг",
     "number": "10",
-    "thumb": "assets/slides/thumbs/10_ai_marketing.webp"
+    "thumb": "assets/v52/thumb-10.webp"
   },
   {
     "id": 10,
-    "file": "assets/slides/11_ai_content_creation.png",
+    "file": "assets/v52/skill-11.webp",
     "title": "AI Content Creation",
     "subtitle": "Создание AI-контента",
     "number": "11",
-    "thumb": "assets/slides/thumbs/11_ai_content_creation.webp"
+    "thumb": "assets/v52/thumb-11.webp"
   },
   {
     "id": 11,
-    "file": "assets/slides/12_api_integrations.png",
+    "file": "assets/v52/skill-12.webp",
     "title": "API / Integrations",
     "subtitle": "API и интеграции",
     "number": "12",
-    "thumb": "assets/slides/thumbs/12_api_integrations.webp"
+    "thumb": "assets/v52/thumb-12.webp"
   },
   {
     "id": 12,
-    "file": "assets/slides/13_no_code_low_code.png",
+    "file": "assets/v52/skill-13.webp",
     "title": "No-code / Low-code",
     "subtitle": "Автоматизация без тяжёлой разработки",
     "number": "13",
-    "thumb": "assets/slides/thumbs/13_no_code_low_code.webp"
+    "thumb": "assets/v52/thumb-13.webp"
   },
   {
     "id": 13,
-    "file": "assets/slides/14_multimodal_ai.png",
+    "file": "assets/v52/skill-14.webp",
     "title": "Multimodal AI",
     "subtitle": "Мультимодальный ИИ",
     "number": "14",
-    "thumb": "assets/slides/thumbs/14_multimodal_ai.webp"
+    "thumb": "assets/v52/thumb-14.webp"
   },
   {
     "id": 14,
-    "file": "assets/slides/15_business_automation.png",
+    "file": "assets/v52/skill-15.webp",
     "title": "Business Automation",
     "subtitle": "Бизнес-автоматизация",
     "number": "15",
-    "thumb": "assets/slides/thumbs/15_business_automation.webp"
+    "thumb": "assets/v52/thumb-15.webp"
   }
 ];
